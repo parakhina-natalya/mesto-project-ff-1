@@ -1,0 +1,40 @@
+{
+  "name": "mesto-project",
+  "version": "0.0.1",
+  "description": "",
+  "homepage": "https://github.com/parakhina-natalya/mesto-project-ff-1#readme",
+  "bugs": {
+    "url": "https://github.com/parakhina-natalya/mesto-project-ff-1/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/parakhina-natalya/mesto-project-ff-1.git"
+  },
+  "license": "ISC",
+  "author": "napar",
+  "main": "index.js",
+  "scripts": {
+    "build": "webpack --mode production",
+    "dev": "webpack serve"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.29.19",
+    "@babel/preset-env": "^7.29.17",
+    "autoprefixer": "^10.7.1",
+    "babel-loader": "^10.1.1",
+    "babel-plugin-polyfill-corejs3": "^1.0.0",
+    "clean-webpack-plugin": "^4.0.0",
+    "css-loader": "^7.1.5",
+    "cssnano": "^10.1.1",
+    "html-loader": "^5.1.0",
+    "html-webpack-plugin": "^5.6.8",
+    "mini-css-extract-plugin": "^2.10.2",
+    "postcss-loader": "^8.2.2",
+    "webpack": "^5.113.0",
+    "webpack-cli": "^7.3.3",
+    "webpack-dev-server": "^6.2.1"
+  },
+  "dependencies": {
+    "core-js": "^3.51.0"
+  }
+}
